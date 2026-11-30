@@ -53,6 +53,7 @@
         "MySQL",
         "SQL Server",
         "Redis",
+        "Neo4j / Cypher",
         "AWS",
         "Azure",
         "Azure DevOps",
@@ -76,6 +77,8 @@
         "Ollama / LM Studio",
         "LangChain / LlamaIndex",
         "Auto-GPT / BabyAGI",
+        "GraphRAG (Neo4j)",
+        "Graph Data Science",
         "RAG (Retrieval-Augmented Generation)"
       ]
     },

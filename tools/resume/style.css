@@ -4,18 +4,18 @@
 
 :root {
   --h2-pb: 1.45pt;
-  --mt-1: 5.5pt; --mt-2: 5pt; --mt-3: 5pt; --mt-4: 5pt; --mt-5: 5pt; --mt-6: 4.5pt;
-  --mb-1: 4pt; --mb-2: 4pt; --mb-3: 3.6pt; --mb-4: 3.6pt; --mb-5: 3.4pt; --mb-6: 3.6pt;
+  --mt-1: 5.5pt; --mt-2: 4pt; --mt-3: 4pt; --mt-4: 4pt; --mt-5: 4pt; --mt-6: 4.5pt;
+  --mb-1: 4pt; --mb-2: 4pt; --mb-3: 3.6pt; --mb-4: 3.6pt; --mb-5: 3.4pt; --mb-6: 3.6pt; --mt-7: 4.5pt; --mb-7: 3.6pt;
   --skill-gap: 1.2pt;
-  --job-gap: 4.2pt;
+  --job-gap: 3.6pt;
   --job-title-lh: 10.4pt;
   --company-lh: 9.8pt;
   --ul-mt: 0.7pt;
   --proj-gap: 3.2pt;
   --link-mt: 0.9pt;
-  --edu-pad: 1.5pt;
+  --edu-pad: 1pt;
   --edu-lh: 9pt;
-  --langs-mt: 7pt;
+  --langs-mt: 3pt;
 }
 
 * { box-sizing: border-box; }
@@ -73,6 +73,7 @@ section:nth-of-type(3) h2 { margin: var(--mt-3) 0 var(--mb-3); }
 section:nth-of-type(4) h2 { margin: var(--mt-4) 0 var(--mb-4); }
 section:nth-of-type(5) h2 { margin: var(--mt-5) 0 var(--mb-5); }
 section:nth-of-type(6) h2 { margin: var(--mt-6) 0 var(--mb-6); }
+section:nth-of-type(7) h2 { margin: var(--mt-7) 0 var(--mb-7); }
 
 p { margin: 0; }
 

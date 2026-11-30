@@ -22,7 +22,7 @@ export const resumes = {
         ["Linguagens & Frameworks:", "Java (Spring Boot, Spring Security), C# / .NET, JavaScript / TypeScript (Next.js, Angular, Ionic), Python, SQL"],
         ["Arquitetura & Design:", "Clean Architecture, Arquitetura Hexagonal, DDD, SOLID, Microsserviços"],
         ["Segurança & Identidade:", "Zero Trust, OAuth2 / JWT, RBAC / ABAC, OWASP"],
-        ["Infraestrutura & Dados:", "Docker, PostgreSQL, MySQL, Redis, CI/CD (GitHub Actions), Git"],
+        ["Infraestrutura & Dados:", "Docker, PostgreSQL, MySQL, Redis, Neo4j, CI/CD (GitHub Actions), Git"],
       ],
     },
     experience: {
@@ -98,6 +98,10 @@ export const resumes = {
         ["Tecnólogo em Análise e Desenvolvimento de Sistemas", "UniCesumar", "fev. 2023 — ago. 2025"],
       ],
     },
+    certifications: {
+      h: "Certificações",
+      text: "Neo4j Certified Professional · Generative AI · Graph Data Science (GraphAcademy, nov. 2026)",
+    },
     languages: {
       h: "Idiomas",
       items: [["Português", "Nativo"], ["Inglês", "Intermediário (B1)"], ["Espanhol", "Básico-Intermediário (A2-B1)"]],
@@ -120,7 +124,7 @@ export const resumes = {
         ["Languages & Frameworks:", "Java (Spring Boot, Spring Security), C# / .NET, JavaScript / TypeScript (Next.js, Angular, Ionic), Python, SQL"],
         ["Architecture & Design:", "Clean Architecture, Hexagonal Architecture, DDD, SOLID, Microservices"],
         ["Security & Identity:", "Zero Trust, OAuth2 / JWT, RBAC / ABAC, OWASP"],
-        ["Infrastructure & Data:", "Docker, PostgreSQL, MySQL, Redis, CI/CD (GitHub Actions), Git"],
+        ["Infrastructure & Data:", "Docker, PostgreSQL, MySQL, Redis, Neo4j, CI/CD (GitHub Actions), Git"],
       ],
     },
     experience: {
@@ -196,6 +200,10 @@ export const resumes = {
         ["Associate Degree in Systems Analysis and Development", "UniCesumar", "Feb 2023 — Aug 2025"],
       ],
     },
+    certifications: {
+      h: "Certifications",
+      text: "Neo4j Certified Professional · Generative AI · Graph Data Science (GraphAcademy, Nov 2026)",
+    },
     languages: {
       h: "Languages",
       items: [["Portuguese", "Native"], ["English", "Intermediate (B1)"], ["Spanish", "Pre-Intermediate (A2-B1)"]],
@@ -218,7 +226,7 @@ export const resumes = {
         ["Lenguajes y Frameworks:", "Java (Spring Boot, Spring Security), C# / .NET, JavaScript / TypeScript (Next.js, Angular, Ionic), Python, SQL"],
         ["Arquitectura y Diseño:", "Clean Architecture, Arquitectura Hexagonal, DDD, SOLID, Microservicios"],
         ["Seguridad e Identidad:", "Zero Trust, OAuth2 / JWT, RBAC / ABAC, OWASP"],
-        ["Infraestructura y Datos:", "Docker, PostgreSQL, MySQL, Redis, CI/CD (GitHub Actions), Git"],
+        ["Infraestructura y Datos:", "Docker, PostgreSQL, MySQL, Redis, Neo4j, CI/CD (GitHub Actions), Git"],
       ],
     },
     experience: {
@@ -293,6 +301,10 @@ export const resumes = {
         ["Especialización en Computer Software Engineering", "Faculdade Famart", "set. 2025 — abr. 2026"],
         ["Tecnólogo en Análisis y Desarrollo de Sistemas", "UniCesumar", "feb. 2023 — ago. 2025"],
       ],
+    },
+    certifications: {
+      h: "Certificaciones",
+      text: "Neo4j Certified Professional · Generative AI · Graph Data Science (GraphAcademy, nov. 2026)",
     },
     languages: {
       h: "Idiomas",

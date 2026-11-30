@@ -7,7 +7,7 @@
  * contagens e campos estáveis (slug/statusKey/group).
  */
 import { describe, it, expect } from "vitest";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
@@ -64,6 +64,21 @@ describe("paridade de conteúdo entre pt-BR / en / es", () => {
   it("7 grupos de skills por locale", () => {
     for (const locale of LOCALES) {
       expect(load("skills", locale).items).toHaveLength(7);
+    }
+  });
+
+  it("3 certificações por locale, mesmos links e imagens existentes", () => {
+    const ref = load("certifications", "pt-BR").items.map((c: any) => [c.href, c.image]);
+    for (const locale of LOCALES) {
+      const items = load("certifications", locale).items;
+      expect(items, locale).toHaveLength(3);
+      expect(items.map((c: any) => [c.href, c.image]), locale).toEqual(ref);
+      for (const c of items) {
+        expect(c.href, `${c.title}/${locale}`).toMatch(
+          /^https:\/\/graphacademy\.neo4j\.com\/c\/[0-9a-f-]{36}$/,
+        );
+        expect(existsSync(join(__dirname, "..", "public", c.image)), c.image).toBe(true);
+      }
     }
   });
 

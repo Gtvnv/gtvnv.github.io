@@ -6,6 +6,7 @@
     "projetos": "Projects",
     "notas": "Technical Notes",
     "formacao": "Education",
+    "certificacoes": "Certifications",
     "idiomas": "Languages",
     "contato": "Contact"
   },
@@ -40,12 +41,16 @@
       "index": "05 / Education",
       "title": "Education"
     },
+    "certificacoes": {
+      "index": "06 / Certifications",
+      "title": "Certifications"
+    },
     "idiomas": {
-      "index": "06 / Languages",
+      "index": "07 / Languages",
       "title": "Languages"
     },
     "contato": {
-      "index": "07 / Contact",
+      "index": "08 / Contact",
       "title": "Let's talk"
     }
   },
@@ -55,6 +60,9 @@
     "details": "See details"
   },
   "noteLink": "Read the full paper ↗",
+  "certificationLabels": {
+    "verify": "Verify certificate ↗"
+  },
   "satelliteLabel": "Z2A Satellite",
   "copyEmail": {
     "idle": "copy email",

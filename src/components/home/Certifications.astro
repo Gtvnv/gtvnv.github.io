@@ -1,0 +1,71 @@
+---
+/**
+ * Certifications — cards com a imagem do certificado (cópia estática em
+ * public/assets/certificacoes) e link para a página oficial de verificação.
+ */
+import SectionHead from "./SectionHead.astro";
+import { withBase } from "../../lib/assets";
+
+interface CertificationItem {
+  title: string;
+  issuer: string;
+  issued: string;
+  href: string;
+  image: string;
+  imageAlt: string;
+}
+
+interface Props {
+  index: string;
+  title: string;
+  items: CertificationItem[];
+  labels: { verify: string };
+}
+
+const { index, title, items, labels } = Astro.props;
+---
+
+<section class="section" id="certificacoes">
+  <div class="container">
+    <SectionHead index={index} title={title} />
+    <div class="cert-grid">
+      {
+        items.map((cert) => (
+          <article class="cert-card">
+            <a
+              class="cert-media"
+              href={cert.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              tabindex="-1"
+              aria-hidden="true"
+            >
+              <img
+                src={withBase(cert.image)}
+                alt={cert.imageAlt}
+                width="1200"
+                height="630"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+            <div class="cert-body">
+              <h3 class="cert-title">{cert.title}</h3>
+              <p class="cert-meta">
+                {cert.issuer} · {cert.issued}
+              </p>
+              <a
+                class="cert-verify"
+                href={cert.href}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {labels.verify}
+              </a>
+            </div>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</section>

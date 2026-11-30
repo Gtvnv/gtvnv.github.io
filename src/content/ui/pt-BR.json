@@ -6,6 +6,7 @@
     "projetos": "Projetos",
     "notas": "Notas Técnicas",
     "formacao": "Formação",
+    "certificacoes": "Certificações",
     "idiomas": "Idiomas",
     "contato": "Contato"
   },
@@ -40,12 +41,16 @@
       "index": "05 / Formação",
       "title": "Formação"
     },
+    "certificacoes": {
+      "index": "06 / Certificações",
+      "title": "Certificações"
+    },
     "idiomas": {
-      "index": "06 / Idiomas",
+      "index": "07 / Idiomas",
       "title": "Idiomas"
     },
     "contato": {
-      "index": "07 / Contato",
+      "index": "08 / Contato",
       "title": "Vamos conversar"
     }
   },
@@ -55,6 +60,9 @@
     "details": "Ver detalhes"
   },
   "noteLink": "Ler artigo completo ↗",
+  "certificationLabels": {
+    "verify": "Verificar certificado ↗"
+  },
   "satelliteLabel": "Satélite Z2A",
   "copyEmail": {
     "idle": "copiar e-mail",

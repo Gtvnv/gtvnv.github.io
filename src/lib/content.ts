@@ -48,6 +48,11 @@ export async function getEducation(locale: Locale) {
   return data.items;
 }
 
+export async function getCertifications(locale: Locale) {
+  const data = (await dataOf("certifications", locale)) as { items: unknown[] };
+  return data.items;
+}
+
 export async function getLanguages(locale: Locale) {
   const data = (await dataOf("languages", locale)) as { items: unknown[] };
   return data.items;
@@ -145,6 +150,7 @@ export type LocaleEntity =
   | "projects"
   | "experience"
   | "education"
+  | "certifications"
   | "languages"
   | "skills"
   | "notes"

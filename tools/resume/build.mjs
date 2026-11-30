@@ -74,6 +74,7 @@ ${section(r.skills.h, `<div class="skills">${skills}</div>`)}
 ${section(r.experience.h, jobs)}
 ${section(r.projects.h, projects)}
 ${section(r.education.h, `<div class="edu">${edu}</div>`)}
+${r.certifications ? section(r.certifications.h, `<p class="certs">${esc(r.certifications.text)}</p>`) : ""}
 ${section(r.languages.h, `<p class="langs">${langs}</p>`)}
 </main></body></html>`;
 }

@@ -1,6 +1,6 @@
 ---
 /**
- * SiteHeader — header sticky da home: brand (dot + nome), nav com as 7 âncoras
+ * SiteHeader — header sticky da home: brand (dot + nome), nav com as 8 âncoras
  * (scroll-spy via underline animada aplicada por JS em nav.ts), nav-toggle
  * hambúrguer mobile com aria-label, e o LangSwitch como <a>.
  */
@@ -13,6 +13,7 @@ interface NavLabels {
   projetos: string;
   notas: string;
   formacao: string;
+  certificacoes: string;
   idiomas: string;
   contato: string;
 }
@@ -34,6 +35,7 @@ const navItems: { id: string; label: string }[] = [
   { id: "projetos", label: nav.projetos },
   { id: "notas", label: nav.notas },
   { id: "formacao", label: nav.formacao },
+  { id: "certificacoes", label: nav.certificacoes },
   { id: "idiomas", label: nav.idiomas },
   { id: "contato", label: nav.contato },
 ];
