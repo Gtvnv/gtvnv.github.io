@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "title": "Neo4j Certified Professional",
+      "issuer": "Neo4j GraphAcademy",
+      "issued": "29 nov. 2026",
+      "href": "https://graphacademy.neo4j.com/c/9bee1675-2074-453f-98f6-21d1995b969f",
+      "image": "assets/certificacoes/neo4j-certified-professional.png",
+      "imageAlt": "Certificado Neo4j Certified Professional emitido pelo Neo4j GraphAcademy para Gustavo Ventura Nery Vianna"
+    },
+    {
+      "title": "Neo4j & Generative AI Certification",
+      "issuer": "Neo4j GraphAcademy",
+      "issued": "29 nov. 2026",
+      "href": "https://graphacademy.neo4j.com/c/c99dc97a-2dfa-4baf-87de-7a336283bf5f",
+      "image": "assets/certificacoes/neo4j-generative-ai.png",
+      "imageAlt": "Certificado Neo4j & Generative AI Certification emitido pelo Neo4j GraphAcademy para Gustavo Ventura Nery Vianna"
+    },
+    {
+      "title": "Neo4j Graph Data Science Certification",
+      "issuer": "Neo4j GraphAcademy",
+      "issued": "29 nov. 2026",
+      "href": "https://graphacademy.neo4j.com/c/d0c50d5e-eeaf-43b7-91b9-2d1bff5ed14b",
+      "image": "assets/certificacoes/neo4j-graph-data-science.png",
+      "imageAlt": "Certificado Neo4j Graph Data Science Certification emitido pelo Neo4j GraphAcademy para Gustavo Ventura Nery Vianna"
+    }
+  ]
+}

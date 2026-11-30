@@ -14,6 +14,7 @@ import Experience from "../components/home/Experience.astro";
 import Projects from "../components/home/Projects.astro";
 import Notes from "../components/home/Notes.astro";
 import Education from "../components/home/Education.astro";
+import Certifications from "../components/home/Certifications.astro";
 import Languages from "../components/home/Languages.astro";
 import Contact from "../components/home/Contact.astro";
 import PersonJsonLd from "../components/PersonJsonLd.astro";
@@ -24,6 +25,7 @@ import {
   getProjects,
   getExperience,
   getEducation,
+  getCertifications,
   getLanguages,
   getSkills,
   getNotes,
@@ -39,6 +41,7 @@ const ui = (await getUi(locale)) as any;
 const projects = (await getProjects(locale)) as any[];
 const experience = (await getExperience(locale)) as any[];
 const education = (await getEducation(locale)) as any[];
+const certifications = (await getCertifications(locale)) as any[];
 const languages = (await getLanguages(locale)) as any[];
 const skills = (await getSkills(locale)) as any[];
 const notes = (await getNotes(locale)) as any[];
@@ -97,6 +100,12 @@ const notes = (await getNotes(locale)) as any[];
     index={ui.sections.formacao.index}
     title={ui.sections.formacao.title}
     items={education}
+  />
+  <Certifications
+    index={ui.sections.certificacoes.index}
+    title={ui.sections.certificacoes.title}
+    items={certifications}
+    labels={ui.certificationLabels}
   />
   <Languages
     index={ui.sections.idiomas.index}

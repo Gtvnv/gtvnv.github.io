@@ -70,6 +70,7 @@ const uiSchema = z.object({
     projetos: z.string(),
     notas: z.string(),
     formacao: z.string(),
+    certificacoes: z.string(),
     idiomas: z.string(),
     contato: z.string(),
   }),
@@ -86,6 +87,7 @@ const uiSchema = z.object({
     projetos: z.object({ index: z.string(), title: z.string() }),
     notas: z.object({ index: z.string(), title: z.string() }),
     formacao: z.object({ index: z.string(), title: z.string() }),
+    certificacoes: z.object({ index: z.string(), title: z.string() }),
     idiomas: z.object({ index: z.string(), title: z.string() }),
     contato: z.object({ index: z.string(), title: z.string() }),
   }),
@@ -95,6 +97,7 @@ const uiSchema = z.object({
     details: z.string(),
   }),
   noteLink: z.string(),
+  certificationLabels: z.object({ verify: z.string() }),
   satelliteLabel: z.string(),
   copyEmail: z.object({ idle: z.string(), done: z.string() }),
   copyPhone: z.object({ idle: z.string(), done: z.string() }),
@@ -165,6 +168,18 @@ const educationSchema = z.object({
   ),
 });
 
+const certificationsSchema = z.object({
+  items: z.array(
+    z.object({
+      title: z.string(),
+      issuer: z.string(),
+      issued: z.string(),
+      href: z.string().url(),
+      image: z.string(),
+      imageAlt: z.string(),
+    }),
+  ),
+});
 const languagesSchema = z.object({
   items: z.array(z.object({ language: z.string(), level: z.string() })),
 });
@@ -312,6 +327,10 @@ export const collections = {
   projects: defineCollection({ loader: localeGlob("projects"), schema: projectsSchema }),
   experience: defineCollection({ loader: localeGlob("experience"), schema: experienceSchema }),
   education: defineCollection({ loader: localeGlob("education"), schema: educationSchema }),
+  certifications: defineCollection({
+    loader: localeGlob("certifications"),
+    schema: certificationsSchema,
+  }),
   languages: defineCollection({ loader: localeGlob("languages"), schema: languagesSchema }),
   skills: defineCollection({ loader: localeGlob("skills"), schema: skillsSchema }),
   notes: defineCollection({ loader: localeGlob("notes"), schema: notesSchema }),
